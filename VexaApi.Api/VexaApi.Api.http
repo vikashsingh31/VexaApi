@@ -1,0 +1,16 @@
+@VexaApi.Api_HostAddress = http://localhost:5001
+
+GET {{VexaApi.Api_HostAddress}}/
+Accept: application/json
+
+###
+
+GET {{VexaApi.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{VexaApi.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

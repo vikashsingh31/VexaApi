@@ -1,0 +1,15 @@
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\bin\Debug\net11.0\VexaApi.Domain.deps.json
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\bin\Debug\net11.0\VexaApi.Domain.dll
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\bin\Debug\net11.0\VexaApi.Domain.pdb
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\obj\Debug\net11.0\VexaApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\obj\Debug\net11.0\VexaApi.Domain.AssemblyInfoInputs.cache
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\obj\Debug\net11.0\VexaApi.Domain.AssemblyInfo.cs
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\obj\Debug\net11.0\VexaApi.Domain.csproj.CoreCompileInputs.cache
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\obj\Debug\net11.0\VexaApi.Domain.dll
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\obj\Debug\net11.0\refint\VexaApi.Domain.dll
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\obj\Debug\net11.0\VexaApi.Domain.pdb
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\obj\Debug\net11.0\ref\VexaApi.Domain.dll
+D:\Projects\Code\VexaApi\src\VexaApi.Domain\obj\Debug\net11.0\VexaApi..B383B7A9.Up2Date
+C:\Users\Dell\AppData\Local\Temp\VexaApiBuild\Debug\net11.0\VexaApi.Domain.deps.json
+C:\Users\Dell\AppData\Local\Temp\VexaApiBuild\Debug\net11.0\VexaApi.Domain.dll
+C:\Users\Dell\AppData\Local\Temp\VexaApiBuild\Debug\net11.0\VexaApi.Domain.pdb
